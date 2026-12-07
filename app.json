@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "SGD Guild RPG",
+    "slug": "sgd-guild-employee-management",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sgdguild.employeemanagement",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Capture photo proof when completing daily quests.",
+        "NSPhotoLibraryUsageDescription": "Attach photo proof from your library when finishing daily tasks."
+      }
+    },
+    "android": {
+      "package": "com.sgdguild.employeemanagement"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Attach photo proof when completing daily quests.",
+          "cameraPermission": "Capture photo proof when completing daily quests."
+        }
+      ]
+    ]
+  }
+}
